@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E42B97F-692A-4FEA-B198-590F712175E1}|CafeSystem\\CafeSystem.csproj|C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\cafesystem\\model\\frmtableselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E42B97F-692A-4FEA-B198-590F712175E1}|CafeSystem\\CafeSystem.csproj|solutionrelative:cafesystem\\model\\frmtableselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E42B97F-692A-4FEA-B198-590F712175E1}|CafeSystem\\CafeSystem.csproj|c:\\users\\scsm11\\onedrive\\documents\\mvs\\cafesystem\\cafesystem\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2E42B97F-692A-4FEA-B198-590F712175E1}|CafeSystem\\CafeSystem.csproj|solutionrelative:cafesystem\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E42B97F-692A-4FEA-B198-590F712175E1}|CafeSystem\\CafeSystem.csproj|C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\cafesystem\\view\\frmkitchenview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E42B97F-692A-4FEA-B198-590F712175E1}|CafeSystem\\CafeSystem.csproj|solutionrelative:cafesystem\\view\\frmkitchenview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E42B97F-692A-4FEA-B198-590F712175E1}|CafeSystem\\CafeSystem.csproj|C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\cafesystem\\model\\frmpos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2E42B97F-692A-4FEA-B198-590F712175E1}|CafeSystem\\CafeSystem.csproj|solutionrelative:cafesystem\\model\\frmpos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E42B97F-692A-4FEA-B198-590F712175E1}|CafeSystem\\CafeSystem.csproj|C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\cafesystem\\model\\frmcheckout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2E42B97F-692A-4FEA-B198-590F712175E1}|CafeSystem\\CafeSystem.csproj|solutionrelative:cafesystem\\model\\frmcheckout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E42B97F-692A-4FEA-B198-590F712175E1}|CafeSystem\\CafeSystem.csproj|C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\cafesystem\\view\\frmkitchenview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2E42B97F-692A-4FEA-B198-590F712175E1}|CafeSystem\\CafeSystem.csproj|solutionrelative:cafesystem\\view\\frmkitchenview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E42B97F-692A-4FEA-B198-590F712175E1}|CafeSystem\\CafeSystem.csproj|C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\cafesystem\\model\\frmpos.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E42B97F-692A-4FEA-B198-590F712175E1}|CafeSystem\\CafeSystem.csproj|solutionrelative:cafesystem\\model\\frmpos.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E42B97F-692A-4FEA-B198-590F712175E1}|CafeSystem\\CafeSystem.csproj|C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\cafesystem\\model\\frmtableselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2E42B97F-692A-4FEA-B198-590F712175E1}|CafeSystem\\CafeSystem.csproj|solutionrelative:cafesystem\\model\\frmtableselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E42B97F-692A-4FEA-B198-590F712175E1}|CafeSystem\\CafeSystem.csproj|C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\cafesystem\\model\\frmpos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E42B97F-692A-4FEA-B198-590F712175E1}|CafeSystem\\CafeSystem.csproj|solutionrelative:cafesystem\\model\\frmpos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E42B97F-692A-4FEA-B198-590F712175E1}|CafeSystem\\CafeSystem.csproj|C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\cafesystem\\view\\frmcategoryview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2E42B97F-692A-4FEA-B198-590F712175E1}|CafeSystem\\CafeSystem.csproj|solutionrelative:cafesystem\\view\\frmcategoryview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\CafeSystem\\MainForm.cs",
+              "RelativeDocumentMoniker": "CafeSystem\\MainForm.cs",
+              "ToolTip": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\CafeSystem\\MainForm.cs [Design]",
+              "RelativeToolTip": "CafeSystem\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T12:05:48.805Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmKitchenView.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\CafeSystem\\View\\frmKitchenView.cs",
+              "RelativeDocumentMoniker": "CafeSystem\\View\\frmKitchenView.cs",
+              "ToolTip": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\CafeSystem\\View\\frmKitchenView.cs [Design]",
+              "RelativeToolTip": "CafeSystem\\View\\frmKitchenView.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T11:40:13.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmTableSelect.cs",
+              "DocumentMoniker": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\CafeSystem\\Model\\frmTableSelect.cs",
+              "RelativeDocumentMoniker": "CafeSystem\\Model\\frmTableSelect.cs",
+              "ToolTip": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\CafeSystem\\Model\\frmTableSelect.cs",
+              "RelativeToolTip": "CafeSystem\\Model\\frmTableSelect.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T11:35:16.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmKitchenView.cs",
+              "DocumentMoniker": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\CafeSystem\\View\\frmKitchenView.cs",
+              "RelativeDocumentMoniker": "CafeSystem\\View\\frmKitchenView.cs",
+              "ToolTip": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\CafeSystem\\View\\frmKitchenView.cs",
+              "RelativeToolTip": "CafeSystem\\View\\frmKitchenView.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowE8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T11:32:42.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmCheckout.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\CafeSystem\\Model\\frmCheckout.cs",
+              "RelativeDocumentMoniker": "CafeSystem\\Model\\frmCheckout.cs",
+              "ToolTip": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\CafeSystem\\Model\\frmCheckout.cs [Design]",
+              "RelativeToolTip": "CafeSystem\\Model\\frmCheckout.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T10:10:26.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmPOS.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\CafeSystem\\Model\\frmPOS.Designer.cs",
+              "RelativeDocumentMoniker": "CafeSystem\\Model\\frmPOS.Designer.cs",
+              "ToolTip": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\CafeSystem\\Model\\frmPOS.Designer.cs",
+              "RelativeToolTip": "CafeSystem\\Model\\frmPOS.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T07:09:51.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmPOS.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\CafeSystem\\Model\\frmPOS.cs",
+              "RelativeDocumentMoniker": "CafeSystem\\Model\\frmPOS.cs",
+              "ToolTip": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\CafeSystem\\Model\\frmPOS.cs [Design]",
+              "RelativeToolTip": "CafeSystem\\Model\\frmPOS.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T06:04:47.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmTableSelect.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\CafeSystem\\Model\\frmTableSelect.cs",
+              "RelativeDocumentMoniker": "CafeSystem\\Model\\frmTableSelect.cs",
+              "ToolTip": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\CafeSystem\\Model\\frmTableSelect.cs [Design]",
+              "RelativeToolTip": "CafeSystem\\Model\\frmTableSelect.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T11:35:13.825Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmCategoryView.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\CafeSystem\\View\\frmCategoryView.cs",
+              "RelativeDocumentMoniker": "CafeSystem\\View\\frmCategoryView.cs",
+              "ToolTip": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\CafeSystem\\View\\frmCategoryView.cs [Design]",
+              "RelativeToolTip": "CafeSystem\\View\\frmCategoryView.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T06:56:47.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmPOS.cs",
+              "DocumentMoniker": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\CafeSystem\\Model\\frmPOS.cs",
+              "RelativeDocumentMoniker": "CafeSystem\\Model\\frmPOS.cs",
+              "ToolTip": "C:\\Users\\SCSM11\\OneDrive\\Documents\\MVS\\CafeSystem\\CafeSystem\\Model\\frmPOS.cs",
+              "RelativeToolTip": "CafeSystem\\Model\\frmPOS.cs",
+              "ViewState": "AgIAAKgBAAAAAAAAAADgvyUCAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T06:11:46.199Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
